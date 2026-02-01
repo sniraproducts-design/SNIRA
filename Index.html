@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SNIRA | Handcrafted Jewelry</title>
+    <style>
+        /* General Styles */
+        body { font-family: 'Helvetica Neue', sans-serif; margin: 0; padding: 0; color: #333; }
+        a { text-decoration: none; color: inherit; }
+        
+        /* Navigation */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; border-bottom: 1px solid #eee; }
+        .logo { font-size: 1.5rem; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; }
+        .nav-links a { margin-left: 20px; font-size: 0.9rem; }
+
+        /* Hero Section */
+        .hero { text-align: center; padding: 80px 20px; background-color: #f9f9f9; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        .hero p { color: #666; margin-bottom: 30px; }
+        .btn { background-color: #000; color: #fff; padding: 12px 24px; border-radius: 4px; display: inline-block; }
+        
+        /* Product Grid */
+        .products { padding: 50px 5%; text-align: center; }
+        .section-title { font-size: 1.8rem; margin-bottom: 40px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .card { border: 1px solid #eee; padding: 10px; border-radius: 8px; }
+        .card img { width: 100%; height: 250px; object-fit: cover; border-radius: 4px; }
+        .card h3 { font-size: 1.1rem; margin: 15px 0 5px; }
+        .card p { color: #888; font-size: 0.9rem; }
+        .price { font-weight: bold; margin-top: 5px; display: block; }
+
+        /* Footer */
+        footer { background-color: #000; color: #fff; text-align: center; padding: 20px; margin-top: 50px; }
+        .whatsapp-link { color: #25D366; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">SNIRA</div>
+        <div class="nav-links">
+            <a href="#shop">Collection</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Elevate Your Style</h1>
+        <p>Exclusive handcrafted earrings and bracelets designed for you.</p>
+        <a href="#shop" class="btn">View Collection</a>
+    </section>
+
+    <section id="shop" class="products">
+        <h2 class="section-title">New Arrivals</h2>
+        <div class="grid">
+            
+            <div class="card">
+                <img src="crystal-rain.jpg" alt="Crystal Rain Flower Drops">
+                <h3>Crystal Rain Flower Drops</h3>
+                <p>Elegant floral design with crystal accents.</p>
+                <span class="price">₹1,200</span>
+                <br><br>
+                <a href="https://wa.me/" class="btn" style="background-color: #25D366; border: none;">Order on WhatsApp</a>
+            </div>
+            
+            <div class="card">
+                <img src="infinity-bangle.jpg" alt="Golden Infinity Bangle">
+                <h3>The Golden Infinity Bangle</h3>
+                <p>Timeless modern geometric style.</p>
+                <span class="price">₹899</span>
+                <br><br>
+                <a href="https://wa.me/" class="btn" style="background-color: #25D366; border: none;">Order on WhatsApp</a>
+            </div>
+
+            <div class="card">
+                <img src="rose-quartz.jpg" alt="Rose Quartz Sun-Catcher Hoops">
+                <h3>Rose Quartz Sun-Catcher</h3>
+                <p>Radiant hoops for a warm glow.</p>
+                <span class="price">₹499</span>
+                <br><br>
+                <a href="https://wa.me/" class="btn" style="background-color: #25D366; border: none;">Order on WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>&copy; 2026 SNIRA Jewelry. All rights reserved.</p>
+        <p>Questions? Chat with us on <a href="#" class="whatsapp-link">WhatsApp</a></p>
+    </footer>
+
+</body>
+</html>
